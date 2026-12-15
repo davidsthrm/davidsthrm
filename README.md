@@ -1,8 +1,10 @@
 ### david
 data science & ai at dhbw ravensburg
 
-some of this makes life easier for my family, my friends or me. the rest i built
-because i wanted to know the answer, and because building it was fun.
+i like making everyday things a little easier for people,
+and i like trying things out just to see what happens.
+most of what's here started at our kitchen table or with
+a question nobody asked me.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/mark-real-wrapped-dark.svg"><img alt="" src="assets/mark-real-wrapped-light.svg"></picture><br>
 [what did you really listen to all year?](https://github.com/davidsthrm/real-wrapped)<br>
