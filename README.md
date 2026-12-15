@@ -1,10 +1,10 @@
-### david
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img alt="david, with five small doodles: headphones, the reichstag dome, a mountain, a bee and a pot" src="assets/header-light.svg" width="560"></picture>
+
 data science & ai at dhbw ravensburg
 
 i like making everyday things a little easier for people,
 and i like trying things out just to see what happens.
-most of what's here started at our kitchen table or with
-a question nobody asked me.
+most of it started with a small problem at home or a question i got curious about.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/mark-real-wrapped-dark.svg"><img alt="" src="assets/mark-real-wrapped-light.svg"></picture><br>
 [what did you really listen to all year?](https://github.com/davidsthrm/real-wrapped)<br>
