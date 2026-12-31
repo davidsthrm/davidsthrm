@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img alt="david, with five small doodles: headphones, the reichstag dome, a mountain, a bee and a pot" src="assets/header-light.svg" width="560"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img alt="david, with six small doodles: headphones, the reichstag dome, a mountain, a bee, a pot and a note with three links" src="assets/header-light.svg" width="560"></picture>
 
 data science & ai at dhbw ravensburg
 
@@ -17,6 +17,10 @@ most of it started with a small problem at home or a question i got curious abou
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/mark-summa-dark.svg"><img alt="" src="assets/mark-summa-light.svg"></picture><br>
 [how do i climb to the exam and still know the trail a year later?](https://github.com/davidsthrm/summa)<br>
 <sub>quiz yourself, repeat after 1 to 16 days, and keep old courses in review after the exam.</sub>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/mark-context-hub-dark.svg"><img alt="" src="assets/mark-context-hub-light.svg"></picture><br>
+[can every ai chat know what i know?](https://github.com/davidsthrm/context-hub)<br>
+<sub>a decision i make in one coding session reaches the next one, whichever tool i open: anything that speaks mcp can be connected.</sub>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/mark-the-hive-is-real-dark.svg"><img alt="" src="assets/mark-the-hive-is-real-light.svg"></picture><br>
 [how long do bees stay on the landing board?](https://github.com/davidsthrm/the-hive-is-real)<br>
