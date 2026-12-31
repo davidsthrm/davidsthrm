@@ -20,7 +20,7 @@ most of it started with a small problem at home or a question i got curious abou
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/mark-context-hub-dark.svg"><img alt="" src="assets/mark-context-hub-light.svg"></picture><br>
 [can every ai chat know what i know?](https://github.com/davidsthrm/context-hub)<br>
-<sub>a decision i make in one coding session is on the card of the next one, whichever of the three tools i open.</sub>
+<sub>a decision i make in one coding session reaches the next one, whichever tool i open: anything that speaks mcp can be connected.</sub>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/mark-the-hive-is-real-dark.svg"><img alt="" src="assets/mark-the-hive-is-real-light.svg"></picture><br>
 [how long do bees stay on the landing board?](https://github.com/davidsthrm/the-hive-is-real)<br>
